@@ -43,8 +43,8 @@ This document outlines the evaluation of various tools for formatting, linting, 
 
 To provide a pristine developer experience, the project strictly uses the following Gradle-driven stack:
 
-1.  **Spotless** (`./gradlew spotlessCheck`) - Unified Kotlin (`ktlint`) and Markdown (`prettier`) formatting.
-2.  **Detekt** (`./gradlew detekt`) - Kotlin code smell analysis.
-3.  **Android Lint** (`./gradlew lintDebug`) - Android-specific bug detection.
-4.  **Kover** (`./gradlew koverVerifyDebug`) - 75% strict test coverage verification.
-5.  **Dokka** (`./gradlew dokkaHtml`) - KDoc presence enforcement.
+1. **Spotless** (`./gradlew spotlessCheck`) - Unified Kotlin (`ktlint`) and Markdown (`prettier`) formatting.
+2. **Detekt** (`./gradlew detekt`) - Kotlin code smell analysis.
+3. **Android Lint** (`./gradlew lintDebug`) - Android-specific bug detection.
+4. **Kover** (`./gradlew koverVerifyDebug`) - 75% strict test coverage verification.
+5. **Dokka** (`./gradlew dokkaHtml`) - KDoc presence enforcement.
