@@ -81,13 +81,13 @@ To install this directly onto the QX60 dashboard (if developer mode is allowed b
 
 You must capture high-resolution images in a landscape aspect ratio (e.g., 1024x768) to publish to Google Play.
 
-**Method 1: Automotive Emulator (Easiest)**
+#### Method 1: Automotive Emulator (Easiest)
 
 1. Launch the app in the Android Studio Automotive Emulator.
 2. Click the **Camera Icon** in the right-hand emulator toolbar.
 3. The high-res screenshot saves to your Desktop.
 
-**Method 2: Physical Vehicle (via adb)**
+#### Method 2: Physical Vehicle (via adb)
 
 1. With your laptop connected to the car via USB, navigate to the clock screen.
 2. Run: `adb exec-out screencap -p > clock_screenshot.png`

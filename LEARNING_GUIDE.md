@@ -22,7 +22,7 @@ _To learn more:_
 Historically, Android UI was built using XML files (`layout_main.xml`) and heavily imperative code (`findViewById`).
 This app uses **Jetpack Compose**, Android's modern declarative UI toolkit.
 
-### How it works here:
+### How it works here
 
 Look at `app/src/main/java/com/infiniti/clock/MainActivity.kt`.
 Notice the `@Composable` annotations. These tell the compiler that this function transforms data into UI hierarchy.
@@ -70,6 +70,6 @@ Look at `app/src/main/AndroidManifest.xml`:
 
 Want to get your hands dirty? Try implementing these features:
 
-1.  **Change the Colors**: Open `Theme.kt` and change `InfinitiGreen` to your favorite color. Run the app and see it update.
-2.  **Add a 24-Hour Toggle**: In `SettingsOverlay.kt`, add a new `SettingRow` that toggles a boolean state for `is24Hour`. Pass that state down to `DigitalClock` and update the `SimpleDateFormat` from `"h:mm a"` to `"HH:mm"`.
-3.  **Break the Build (Safely!)**: Delete a KDoc comment above a function and run `./gradlew dokkaHtml`. Watch the build fail. Add it back and run it again. This teaches you how our automated quality checks keep the codebase clean!
+1. **Change the Colors**: Open `Theme.kt` and change `InfinitiGreen` to your favorite color. Run the app and see it update.
+2. **Add a 24-Hour Toggle**: In `SettingsOverlay.kt`, add a new `SettingRow` that toggles a boolean state for `is24Hour`. Pass that state down to `DigitalClock` and update the `SimpleDateFormat` from `"h:mm a"` to `"HH:mm"`.
+3. **Break the Build (Safely!)**: Delete a KDoc comment above a function and run `./gradlew dokkaHtml`. Watch the build fail. Add it back and run it again. This teaches you how our automated quality checks keep the codebase clean!
